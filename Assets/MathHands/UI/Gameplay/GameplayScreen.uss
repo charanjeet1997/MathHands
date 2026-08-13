@@ -1,0 +1,165 @@
+.screen {
+    flex-grow: 1;
+    background-color: rgb(14, 16, 24);
+}
+
+.hidden {
+    display: none;
+}
+
+/* --- Camera preview ------------------------------------------------------ */
+
+/* Absolute so it floats over the layout without pushing the problem around.
+   Sits under the timer bar in the top-right corner. */
+.camera-preview {
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    width: 180px;
+    height: 240px;
+    border-radius: 16px;
+    overflow: hidden;
+    border-width: 2px;
+    border-color: rgba(255, 255, 255, 0.25);
+    background-color: rgb(20, 24, 36);
+    align-items: center;
+    justify-content: center;
+}
+
+.webcam {
+    width: 100%;
+    height: 100%;
+}
+
+/* Shown behind the feed; covered once a texture is assigned. */
+.camera-status {
+    position: absolute;
+    color: rgba(228, 233, 245, 0.5);
+    font-size: 20px;
+    -unity-text-align: middle-center;
+}
+
+/* --- HUD ----------------------------------------------------------------- */
+
+.hud {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 16px;
+    padding-bottom: 8px;
+}
+
+.hud-item {
+    color: rgb(228, 233, 245);
+    font-size: 30px;
+    -unity-font-style: bold;
+}
+
+.lives {
+    color: rgb(255, 106, 122);
+    letter-spacing: 4px;
+}
+
+/* --- Timer --------------------------------------------------------------- */
+
+.timer-track {
+    height: 10px;
+    margin-left: 20px;
+    margin-right: 20px;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.15);
+    overflow: hidden;
+}
+
+.timer-fill {
+    height: 100%;
+    width: 100%;
+    border-radius: 5px;
+    background-color: rgb(94, 214, 164);
+}
+
+/* Both set from C# as the clock runs down. */
+.timer-fill.warning {
+    background-color: rgb(255, 196, 84);
+}
+
+.timer-fill.critical {
+    background-color: rgb(255, 106, 122);
+}
+
+/* --- Problem and live count ---------------------------------------------- */
+
+.panel {
+    flex-grow: 1;
+    align-items: center;
+    justify-content: center;
+}
+
+.expression {
+    color: rgb(255, 255, 255);
+    font-size: 96px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+}
+
+/* --- Detected count (bottom) --------------------------------------------- */
+
+.detection {
+    align-items: center;
+    padding-top: 16px;
+    padding-bottom: 40px;
+}
+
+/* Sized to read at a glance while the hands are held up. */
+.count {
+    color: rgb(94, 214, 164);
+    font-size: 140px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+}
+
+/* Dimmed while no hand is tracked, so a leftover number never looks live. */
+.count.stale {
+    color: rgba(228, 233, 245, 0.35);
+}
+
+.detection-caption {
+    color: rgba(228, 233, 245, 0.5);
+    font-size: 22px;
+    letter-spacing: 2px;
+}
+
+.hint {
+    color: rgba(228, 233, 245, 0.75);
+    font-size: 26px;
+    -unity-text-align: middle-center;
+    white-space: normal;
+}
+
+/* --- Feedback banner ----------------------------------------------------- */
+
+.banner {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 45%;
+    padding-top: 18px;
+    padding-bottom: 18px;
+    align-items: center;
+}
+
+.banner-text {
+    font-size: 56px;
+    -unity-font-style: bold;
+    color: rgb(255, 255, 255);
+}
+
+.banner.correct {
+    background-color: rgba(46, 160, 116, 0.92);
+}
+
+.banner.incorrect {
+    background-color: rgba(196, 78, 92, 0.92);
+}

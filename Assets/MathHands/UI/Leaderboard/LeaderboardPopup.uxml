@@ -1,0 +1,13 @@
+﻿<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/MathHands/UI/Leaderboard/LeaderboardPopup.uss" />
+
+    <!-- A popup rather than a screen: it sits over whatever is beneath it -->
+    <ui:VisualElement name="leaderboard-root" class="screen popup-backdrop">
+        <ui:VisualElement name="popup-card" class="card">
+            <ui:Label class="title" text="Best Scores" />
+            <ui:ScrollView name="leaderboard-list" class="list" />
+            <ui:Label name="empty-label" class="empty hidden" text="No scores yet." />
+            <ui:Button name="close-button" class="button" text="Back" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

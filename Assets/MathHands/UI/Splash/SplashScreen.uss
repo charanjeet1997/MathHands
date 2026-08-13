@@ -1,0 +1,32 @@
+.screen {
+    flex-grow: 1;
+}
+
+/* Opaque, unlike the other screens: nothing should show through before the
+   camera is confirmed running. */
+.overlay {
+    flex-grow: 1;
+    align-items: center;
+    justify-content: center;
+    padding-left: 32px;
+    padding-right: 32px;
+    background-color: rgb(14, 16, 24);
+}
+
+.title {
+    font-size: 84px;
+    -unity-font-style: bold;
+    color: rgb(94, 214, 164);
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: rgba(228, 233, 245, 0.8);
+    font-size: 26px;
+    -unity-text-align: middle-center;
+    white-space: normal;
+}
+
+.hidden {
+    display: none;
+}

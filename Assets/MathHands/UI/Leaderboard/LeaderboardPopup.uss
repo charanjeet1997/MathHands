@@ -1,0 +1,95 @@
+.screen {
+    flex-grow: 1;
+}
+
+.popup-backdrop {
+    flex-grow: 1;
+    align-items: center;
+    justify-content: center;
+    padding-left: 24px;
+    padding-right: 24px;
+    background-color: rgba(6, 8, 14, 0.8);
+}
+
+/* Inset card so the screen underneath stays visible around the edges and the
+   popup reads as layered rather than as another full screen. */
+.card {
+    width: 100%;
+    max-height: 80%;
+    align-items: center;
+    padding-top: 32px;
+    padding-bottom: 24px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 28px;
+    background-color: rgb(20, 24, 36);
+}
+
+.title {
+    color: rgb(255, 255, 255);
+    font-size: 56px;
+    -unity-font-style: bold;
+    margin-bottom: 20px;
+}
+
+.list {
+    width: 100%;
+    flex-grow: 1;
+    margin-bottom: 20px;
+}
+
+.row {
+    flex-direction: row;
+    align-items: center;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    border-bottom-width: 1px;
+    border-bottom-color: rgba(255, 255, 255, 0.1);
+}
+
+.rank {
+    width: 15%;
+    color: rgba(228, 233, 245, 0.55);
+    font-size: 26px;
+}
+
+.name {
+    flex-grow: 1;
+    color: rgb(228, 233, 245);
+    font-size: 28px;
+}
+
+.score {
+    color: rgb(94, 214, 164);
+    font-size: 28px;
+    -unity-font-style: bold;
+}
+
+/* The run that was just submitted. */
+.row.highlight .name {
+    color: rgb(255, 255, 255);
+    -unity-font-style: bold;
+}
+
+.empty {
+    color: rgba(228, 233, 245, 0.6);
+    font-size: 26px;
+    margin-bottom: 24px;
+}
+
+.button {
+    width: 78%;
+    height: 84px;
+    font-size: 32px;
+    -unity-font-style: bold;
+    color: rgb(12, 16, 24);
+    background-color: rgb(94, 214, 164);
+    border-radius: 42px;
+    border-width: 0;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.hidden {
+    display: none;
+}

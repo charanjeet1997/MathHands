@@ -1,0 +1,40 @@
+﻿<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/MathHands/UI/Gameplay/GameplayScreen.uss" />
+
+    <ui:VisualElement name="gameplay-root" class="screen">
+
+        <!-- Small corner preview: confirms the camera is live and lets the player check
+             their hands are in frame, without covering the problem -->
+        <ui:VisualElement name="camera-preview" class="camera-preview">
+            <ui:Image name="webcam-view" class="webcam" />
+            <ui:Label name="camera-status-label" class="camera-status" text="No camera" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="hud" class="hud">
+            <ui:Label name="score-label" class="hud-item" text="Score 0" />
+            <ui:Label name="level-label" class="hud-item" text="Level 1" />
+            <ui:Label name="lives-label" class="hud-item lives" text="* * *" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="timer-track" class="timer-track">
+            <ui:VisualElement name="timer-fill" class="timer-fill" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="play-panel" class="panel">
+            <ui:Label name="expression-label" class="expression" text="4 + 3" />
+        </ui:VisualElement>
+
+        <!-- Detected finger count, pinned to the bottom: the player glances down at it
+             while their hands are up, so it stays clear of the problem -->
+        <ui:VisualElement name="detection-panel" class="detection">
+            <ui:Label name="hint-label" class="hint" text="Show me your hands" />
+            <ui:Label name="count-label" class="count" text="0" />
+            <ui:Label class="detection-caption" text="fingers detected" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="feedback-banner" class="banner hidden">
+            <ui:Label name="feedback-label" class="banner-text" text="" />
+        </ui:VisualElement>
+
+    </ui:VisualElement>
+</ui:UXML>

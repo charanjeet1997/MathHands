@@ -1,0 +1,15 @@
+﻿<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/MathHands/UI/GameOver/GameOverScreen.uss" />
+
+    <ui:VisualElement name="gameover-root" class="screen overlay">
+        <ui:Label class="title" text="Game Over" />
+        <ui:Label name="final-score-label" class="subtitle" text="Score 0" />
+        <ui:Label name="reached-level-label" class="reached" text="Reached level 1" />
+
+        <!-- Only shown when the run made the table -->
+        <ui:Label name="new-best-label" class="prompt hidden" text="New high score!" />
+
+        <ui:Button name="retry-button" class="button" text="Play Again" />
+        <ui:Button name="leaderboard-button" class="button secondary" text="Leaderboard" />
+    </ui:VisualElement>
+</ui:UXML>

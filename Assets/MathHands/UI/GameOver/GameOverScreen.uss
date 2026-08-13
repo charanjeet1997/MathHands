@@ -1,0 +1,75 @@
+.screen {
+    flex-grow: 1;
+}
+
+.overlay {
+    flex-grow: 1;
+    align-items: center;
+    justify-content: center;
+    padding-left: 32px;
+    padding-right: 32px;
+    background-color: rgb(14, 16, 24);
+}
+
+.title {
+    color: rgb(255, 255, 255);
+    font-size: 72px;
+    -unity-font-style: bold;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: rgba(228, 233, 245, 0.8);
+    font-size: 26px;
+    -unity-text-align: middle-center;
+    white-space: normal;
+    margin-bottom: 8px;
+}
+
+.reached {
+    color: rgba(228, 233, 245, 0.7);
+    font-size: 26px;
+    margin-bottom: 28px;
+}
+
+.submit-group {
+    width: 100%;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.prompt {
+    color: rgb(94, 214, 164);
+    font-size: 30px;
+    -unity-font-style: bold;
+    margin-bottom: 12px;
+}
+
+.name-field {
+    width: 78%;
+    height: 76px;
+    font-size: 30px;
+    margin-bottom: 16px;
+}
+
+.button {
+    width: 78%;
+    height: 84px;
+    font-size: 32px;
+    -unity-font-style: bold;
+    color: rgb(12, 16, 24);
+    background-color: rgb(94, 214, 164);
+    border-radius: 42px;
+    border-width: 0;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.button.secondary {
+    color: rgb(228, 233, 245);
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.hidden {
+    display: none;
+}

@@ -1,0 +1,15 @@
+﻿<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/MathHands/UI/Start/StartScreen.uss" />
+
+    <ui:VisualElement name="start-root" class="screen overlay">
+        <ui:Label class="title" text="MathHands" />
+        <ui:Label class="subtitle" text="Answer with your fingers. Prop your phone up so both hands are free." />
+        <ui:Label name="best-score-label" class="best-score" text="" />
+
+        <ui:TextField name="username-field" class="name-field" max-length="12" />
+        <ui:Label name="name-error-label" class="name-error hidden" text="Please enter your name" />
+
+        <ui:Button name="play-button" class="button" text="Play" />
+        <ui:Button name="leaderboard-button" class="button secondary" text="Leaderboard" />
+    </ui:VisualElement>
+</ui:UXML>
